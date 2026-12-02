@@ -18,7 +18,7 @@ INIT_RESP="$(curl -fsS -X POST "${MCP_URL}" \
     "params": {
       "protocolVersion": "2025-03-26",
       "capabilities": {},
-      "clientInfo": { "name": "launchfiles-mcp-verify", "version": "2.1.1" }
+      "clientInfo": { "name": "launchfiles-mcp-verify", "version": "2.2.1" }
     }
   }')"
 echo "${INIT_RESP}" | head -c 500
