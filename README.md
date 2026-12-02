@@ -4,7 +4,7 @@ Hosted **Streamable HTTP** Model Context Protocol (MCP) server for live website 
 
 - **Remote MCP Endpoint:** `https://launchfiles.app/api/mcp`
 - **Transport:** `streamable-http` (JSON-RPC 2.0 over HTTPS — no local Docker, Node, or Python server required)
-- **Registry ID:** `app.launchfiles/launchfiles` (`v2.2.0`)
+- **Registry ID:** `app.launchfiles/launchfiles` (`v2.2.1`)
 - **Publisher:** LaunchFiles Operations ([support@launchfiles.app](mailto:support@launchfiles.app))
 - **Website & Docs:** [https://launchfiles.app/mcp-distribution](https://launchfiles.app/mcp-distribution)
 
@@ -213,11 +213,10 @@ curl -sS -X POST https://launchfiles.app/api/mcp \
 
 ## Repository Contents
 
-- [`server.json`](./server.json) — Official MCP Registry manifest (`2025-12-11` schema, version `2.1.1`)
+- [`server.json`](./server.json) — Official MCP Registry manifest (`2025-12-11` schema, version `2.2.1`)
 - [`.cursor/mcp.json`](./.cursor/mcp.json) — Drop-in Cursor Streamable HTTP MCP config
 - [`claude_desktop_config.json`](./claude_desktop_config.json) — Claude Desktop remote HTTP & `mcp-remote` example configs
 - [`examples/verify-mcp.sh`](./examples/verify-mcp.sh) — Executable `curl` smoke-test script (`initialize`, `tools/list`, public tool calls)
-- [`SUBMISSION_RUNBOOK.md`](./SUBMISSION_RUNBOOK.md) — Founder-approved publishing checklist (GitHub repo, Official MCP Registry, Glama connector, and [`punkpeye/awesome-remote-mcp-servers`](https://github.com/punkpeye/awesome-remote-mcp-servers) PR)
 - [`LICENSE`](./LICENSE) — MIT License
 
 ### Remote Directory Listing (`awesome-remote-mcp-servers`)
@@ -257,4 +256,4 @@ For stdio-only MCP clients (like Claude Desktop), connect without cloning or man
 }
 ```
 
-Or run directly via terminal: `npx -y github:venkork/launchfiles-mcp` (package ID: `launchfiles-mcp@2.2.0`).
+Or run directly via terminal: `npx -y github:venkork/launchfiles-mcp` (package ID: `launchfiles-mcp@2.2.1`).
