@@ -1,4 +1,6 @@
 # LaunchFiles Remote MCP Server (`app.launchfiles/launchfiles`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-venkork-launchfiles-mcp-89094e19/badge.svg)](https://www.tensorblock.co/mcp/servers/github-venkork-launchfiles-mcp-89094e19)
+
 
 Hosted **Streamable HTTP** Model Context Protocol (MCP) server for live website checkout drift diagnostics, Chromium UX inspection, Google Search Console SEO opportunity audits, longitudinal domain horizon memory, and verified directory distribution.
 
